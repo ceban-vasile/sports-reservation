@@ -4,4 +4,5 @@
   <Project Path="SportsReservation.Application/SportsReservation.Application.csproj" />
   <Project Path="SportsReservation.Domain/SportsReservation.Domain.csproj" />
   <Project Path="SportsReservation.Infrastructure/SportsReservation.Infrastructure.csproj" />
+  <Project Path="SportsReservation.Notifications/SportsReservation.Notifications.csproj" />
 </Solution>
