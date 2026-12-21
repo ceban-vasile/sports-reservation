@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Shared/Shared.csproj" />
+  <Project Path="SportsReservation.API/SportsReservation.API.csproj" />
+  <Project Path="SportsReservation.Application/SportsReservation.Application.csproj" />
+  <Project Path="SportsReservation.Domain/SportsReservation.Domain.csproj" />
+  <Project Path="SportsReservation.Infrastructure/SportsReservation.Infrastructure.csproj" />
+</Solution>
